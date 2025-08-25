@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday Disha 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating décor (subtle hearts/stars) -->
+  <div class="float-layer"></div>
+
+  <!-- Sticky Nav -->
+  <header class="nav">
+    <a href="#hero" class="brand">Disha • Birthday</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#special">Special</a>
+      <a href="#quotes">Quotes</a>
+      <a href="#countdown">Countdown</a>
+      <a href="#carousel">Memories</a>
+      <a href="#finale">Finale</a>
+      <button id="musicToggle" aria-label="Toggle music">🎵</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="confetti-layer"></div>
+    <div class="balloons">
+      <div class="balloon b1"></div>
+      <div class="balloon b2"></div>
+      <div class="balloon b3"></div>
+      <div class="balloon b4"></div>
+      <div class="balloon b5"></div>
+    </div>
+    <div class="hero-content">
+      <h1>🎂 Happy Birthday, Disha! 🎂</h1>
+      <p class="tagline">21 years of sweetness, care, and endless smiles ✨</p>
+      <a href="#about" class="btn primary">Let's go ahead</a>
+    </div>
+  </section>
+
+  <!-- ABOUT HER -->
+  <section id="about" class="section about">
+    <div class="about-grid">
+      <figure class="about-photo">
+        <img src="assets\photos\dishahero.PNG" alt="Disha photo placeholder">
+        <figcaption>Radiance in every frame</figcaption>
+      </figure>
+      <div class="about-text">
+        <h2>Disha</h2>
+        <p>You Turned 21.But heart always ahead in kindness.You light up the room, beign sweet, caring.Here’s to celebrating not just your birthday, but the amazing person you are.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT MAKES HER SPECIAL -->
+  <section id="special" class="section alt">
+    <h2>🌟 What Makes Her Special</h2>
+    <div class="countdown-grid">
+      <div><span>100%</span><small>Kind Heart</small></div>
+      <div><span>∞</span><small>Love & Care</small></div>
+      <div><span>24/7</span><small>Smiles</small></div>
+      <div><span>1</span><small>In a Billion</small></div>
+    </div>
+  </section>
+
+  <!-- SURPRISE -->
+  <section id="surprise" class="section">
+    <h2>🎁 A Little Surprise</h2>
+    <p>Click the button.</p>
+    <button id="surpriseBtn" class="btn">Show a Wish</button>
+  </section>
+
+  <!-- Modal -->
+  <div id="wishModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="wishText">
+      <button class="modal-close" id="closeModal" aria-label="Close">✖</button>
+      <div class="modal-body">
+        <h3 id="wishText">You are loved beyond words 💖</h3>
+        <button id="moreWish" class="btn ghost">Another one!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COUNTDOWN -->
+  <section id="countdown" class="section alt" data-target="2025-08-27">
+    <h2>⏳ Countdown to the Big Day</h2>
+    <div class="countdown-grid">
+      <div><span id="days">00</span><small>Days</small></div>
+      <div><span id="hours">00</span><small>Hours</small></div>
+      <div><span id="minutes">00</span><small>Minutes</small></div>
+      <div><span id="seconds">00</span><small>Seconds</small></div>
+    </div>
+    <p id="countdownMsg" class="muted"></p>
+  </section>
+
+  <!-- DEDICATION BANNER -->
+  <section id="banner" class="banner">
+    <p>This site is only for you, Disha 💜</p>
+  </section>
+
+  <!-- MEMORY CAROUSEL -->
+  <section id="carousel" class="section">
+    <h2>📸 Favorite Moments</h2>
+    <p class="muted">Just a glimpse of Disha.</p>
+    <div class="caro-wrap">
+      <button class="caro-btn left" aria-label="Previous">&#10094;</button>
+      <div class="caro-track">
+        <figure class="card">
+          <img src="assets\photos\memory1.PNG" alt="Memory 1">
+          <figcaption>Smile that melts hearts</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="assets\photos\memory2.PNG" alt="Memory 2">
+          <figcaption>Just, Disha vibes!</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="assets\photos\memory3.PNG" alt="Memory 3">
+          <figcaption>Pure joy</figcaption>
+        </figure>
+      </div>
+      <button class="caro-btn right" aria-label="Next">&#10095;</button>
+    </div>
+    <div class="caro-dots" aria-hidden="true"></div>
+  </section>
+
+  <!-- CELEBRATE -->
+  <section id="celebrate" class="section">
+    <h2>🎊 Celebrate Now</h2>
+    <button id="confettiBtn" class="btn primary">Launch Confetti</button>
+    <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  </section>
+<!-- VIDEO SECTION -->
+<section id="video" class="section alt">
+  <h2>🎥 A Special Video</h2>
+  <p class="muted">How heartmelting Disha is!💜</p>
+  <div class="video-frame">
+    <!-- Option 1: YouTube Embed -->
+   <video controls preload="metadata" poster="assets\photos\VideoPoster.PNG">
+  <source src="assets/video/birthday.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+    
+    <!-- Option 2 (replace iframe with a local video): -->
+    <!--
+    <video controls preload="metadata" poster="assets\photos\VideoPoster.PNG">
+  <source src="assets\video\IMG_8540.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+    -->
+  </div>
+</section>
+  <!-- QUOTES / LINES -->
+  <section id="quotes" class="section alt">
+    <h2>💬 Quote</h2>
+    <p class="muted">Just be the way you are,Disha</p>
+  </section>
+
+  <!-- FLOATING QUOTES BAR -->
+  <div id="quotesBar" class="quotes-bar" aria-live="polite">
+    <div class="quotes-track"></div>
+  </div>
+
+  <!-- FINALE -->
+  <section id="finale" class="finale">
+    <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+    <div class="finale-card">
+      <h2>With all my heart 💖</h2>
+      <p>May this year bring you laughter, love, and all your favorite things.</p>
+      <button id="replayBtn" class="btn">Sparkles ✨</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Made with 💜 for Disha • © <span id="year"></span></p>
+    <p class="muted">Dedicated for Disha, today & always ✨</p>
+  </footer>
+
+<audio id="bgm" loop preload="auto" autoplay muted>
+  <source src="assets/music/music.mp3" type="audio/mpeg">
+</audio>\
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
